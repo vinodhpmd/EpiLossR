@@ -9,7 +9,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/vinodhpmd/EpiLossR/blob/master/inst/CITATION)
+[`inst/CITATION`](https://github.com/vinodhpmd/EpiLossR/blob/EpiLossR/inst/CITATION)
 
 Obli Rajendran V, Aaradhana K (2026). EpiLossR: Estimation of Mortality
 and Morbidity Losses in Animal Diseases. R package version 0.1.0.
