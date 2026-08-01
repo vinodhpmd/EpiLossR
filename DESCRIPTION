@@ -1,0 +1,41 @@
+Package: EpiLossR
+Type: Package
+Title: Estimation of Mortality and Morbidity Losses in Animal Diseases
+Version: 0.1.0
+Date: 2026-08-01
+Authors@R:
+    c(
+      person(
+        given = "Vinodhkumar",
+        family = "Obli Rajendran",
+        role = c("aut", "cre"),
+        email = "vinodhkumar.rajendran@gmail.com"
+      ),
+      person(
+        given = "Keerthi",
+        family = "Aaradhana",
+        role = "aut",
+        email = "vkeerthi1817@gmail.com"
+      )
+    )
+Description: Provides tools for estimating direct economic losses
+    associated with mortality and morbidity in animal diseases.
+    The package implements standardized calculations for mortality
+    and morbidity losses using a common S3 object framework with
+    methods for summarization, visualization, and data export.
+    It is intended for veterinary epidemiologists, animal health
+    economists, researchers, and students.
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends:
+    R (>= 4.2.0)
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+URL: https://github.com/vinodhpmd/EpiLossR
+BugReports: https://github.com/vinodhpmd/EpiLossR/issues

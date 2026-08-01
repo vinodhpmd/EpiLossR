@@ -1,0 +1,171 @@
+---
+title: "EpiLossR"
+output: github_document
+---
+
+# EpiLossR
+
+<!-- badges: start -->
+
+[![CRAN status](https://www.r-pkg.org/badges/version/EpiLossR)](https://CRAN.R-project.org/package=EpiLossR)
+
+<!-- badges: end -->
+
+## Overview
+
+**EpiLossR** is an R package for estimating the direct economic losses associated with animal diseases. Version **0.1.0** focuses on standardized estimation of mortality- and morbidity-related losses using a unified S3 framework.
+
+The package is intended for:
+
+- Veterinary epidemiologists
+- Animal health economists
+- Researchers
+- Veterinarians
+- Students
+- Government and animal health agencies
+
+## Features
+
+- Unified loss estimation using `estimate_loss()`
+- Mortality loss estimation
+- Morbidity loss estimation
+- Standardized S3 output (`epi_loss`)
+- Summary and print methods
+- Publication-ready plotting
+- Data frame conversion for downstream analysis
+
+## Installation
+
+### CRAN
+
+```r
+install.packages("EpiLossR")
+```
+
+### Development Version
+
+```r
+remotes::install_github("vinodhpmd/EpiLossR")
+```
+
+## Quick Start
+
+```r
+library(EpiLossR)
+```
+
+### Mortality Loss
+
+```r
+mort <- estimate_loss(
+  type = "mortality",
+  animals = 100,
+  mortality = 5,
+  value = 10000
+)
+
+mort
+summary(mort)
+plot(mort)
+```
+
+### Morbidity Loss
+
+```r
+morb <- estimate_loss(
+  type = "morbidity",
+  affected = 20,
+  duration = 10,
+  daily_loss = 100,
+  treatment_cost = 5000
+)
+
+morb
+summary(morb)
+plot(morb)
+```
+
+## Individual Functions
+
+The individual functions remain available.
+
+### Mortality
+
+```r
+mortality_loss(
+  animals = 100,
+  mortality = 5,
+  value = 10000
+)
+```
+
+### Morbidity
+
+```r
+morbidity_loss(
+  affected = 20,
+  duration = 10,
+  daily_loss = 100,
+  treatment_cost = 5000
+)
+```
+
+## Export Results
+
+```r
+loss <- estimate_loss(
+  type = "mortality",
+  animals = 100,
+  mortality = 5,
+  value = 10000
+)
+
+as.data.frame(loss)
+```
+
+## Package Structure
+
+### Main Functions
+
+- `estimate_loss()`
+- `mortality_loss()`
+- `morbidity_loss()`
+
+### S3 Methods
+
+- `print()`
+- `summary()`
+- `plot()`
+- `as.data.frame()`
+
+## Future Development
+
+Planned future releases will include:
+
+- Milk production loss
+- Meat production loss
+- Egg production loss
+- Wool production loss
+- Treatment and vaccination costs
+- Cost–benefit analysis
+- Monte Carlo uncertainty analysis
+- Reporting tools
+- Interactive Shiny applications
+
+## Citation
+
+If you use **EpiLossR** in research or publications, please cite:
+
+> Obli Rajendran V, Aaradhana K. *EpiLossR: Estimation of Mortality and Morbidity Losses in Animal Diseases*. R package version 0.1.0.
+
+## Authors
+
+**Vinodhkumar Obli Rajendran**  
+ICAR–Indian Veterinary Research Institute (ICAR-IVRI), Bareilly, India
+
+**Keerthi Aaradhana**  
+BITS Pilani, Pilani Campus, Rajasthan, India
+
+## License
+
+GPL (>= 3)
