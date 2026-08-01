@@ -1,6 +1,6 @@
 Package: EpiLossR
 Type: Package
-Title: Estimation of Mortality and Morbidity Losses in Animal Diseases
+Title: Economic Loss Estimation for Animal Disease Mortality and Morbidity
 Version: 0.1.0
 Date: 2026-08-01
 Authors@R:
@@ -18,21 +18,23 @@ Authors@R:
         email = "vkeerthi1817@gmail.com"
       )
     )
-Description: Provides tools for estimating direct economic losses
-    associated with mortality and morbidity in animal diseases.
-    The package implements standardized calculations for mortality
-    and morbidity losses using a common S3 object framework with
-    methods for summarization, visualization, and data export.
-    It is intended for veterinary epidemiologists, animal health
-    economists, researchers, and students.
+Description: Provides standardized tools for estimating direct economic
+    losses associated with mortality and morbidity in animal diseases.
+    The package implements reproducible methods for calculating
+    mortality- and morbidity-related losses using a common S3 object
+    framework with methods for summarization, visualization, and data
+    export. It is intended for veterinary epidemiologists, animal
+    health economists, veterinarians, researchers, and students.
 License: GPL (>= 3)
 Encoding: UTF-8
+Language: en-US
+ByteCompile: true
 Depends:
     R (>= 4.2.0)
 Suggests:
-    testthat (>= 3.0.0),
     knitr,
-    rmarkdown
+    rmarkdown,
+    testthat (>= 3.0.0)
 VignetteBuilder: knitr
 Config/testthat/edition: 3
 Roxygen: list(markdown = TRUE)

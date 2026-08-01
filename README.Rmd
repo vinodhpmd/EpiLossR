@@ -8,7 +8,8 @@ output: github_document
 <!-- badges: start -->
 
 [![CRAN status](https://www.r-pkg.org/badges/version/EpiLossR)](https://CRAN.R-project.org/package=EpiLossR)
-
+[![R-CMD-check](https://github.com/vinodhpmd/EpiLossR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/vinodhpmd/EpiLossR/actions/workflows/R-CMD-check.yaml)
+[![Codecov test coverage](https://codecov.io/gh/vinodhpmd/EpiLossR/graph/badge.svg)](https://app.codecov.io/gh/vinodhpmd/EpiLossR)
 <!-- badges: end -->
 
 ## Overview

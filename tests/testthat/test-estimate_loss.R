@@ -40,3 +40,21 @@ test_that("invalid type throws an error", {
   )
   
 })
+test_that("estimate_loss returns identical object", {
+  
+  a <- estimate_loss(
+    type = "mortality",
+    animals = 100,
+    mortality = 5,
+    value = 10000
+  )
+  
+  b <- mortality_loss(
+    animals = 100,
+    mortality = 5,
+    value = 10000
+  )
+  
+  expect_equal(a$estimate, b$estimate)
+  
+})
